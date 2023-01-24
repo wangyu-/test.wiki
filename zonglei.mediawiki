@@ -1,7 +1,3 @@
 zong
 
-<math>rotA = \left| {\begin{array}{*{20}{c}}
-  i&j&k \\ 
-  {\frac{\partial }{{\partial x}}}&{\frac{\partial }{{\partial y}}}&{\frac{\partial }{{\partial z}}} \\ 
-  P&Q&R 
-\end{array}} \right| = \left( {\frac{{\partial R}}{{\partial y}} - \frac{{\partial Q}}{{\partial z}}} \right)i + \left( {\frac{{\partial P}}{{\partial z}} - \frac{{\partial r}}{{\partial x}}} \right)j + \left( {\frac{{\partial Q}}{{\partial x}} - \frac{{\partial P}}{{\partial y}}} \right)k</math>
+<pre>a</pre>
