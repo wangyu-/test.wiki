@@ -29,3 +29,13 @@ z = f(x,y),{f'_x}({x_0},{y_0}) = 0,{f'_y}({x_0},{y_0}) = 0,{f''_{xx}}({x_0},{y_0
   AC - B^2 = 0 \text{ 不确定} 
 \end{cases}
 $$
+
+$$
+\left\\{
+\begin{array}{c}
+a_1x+b_1y+c_1z=d_1 \\ 
+a_2x+b_2y+c_2z=d_2 \\ 
+a_3x+b_3y+c_3z=d_3
+\end{array}
+\right. 
+$$
